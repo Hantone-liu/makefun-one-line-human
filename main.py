@@ -1,8 +1,8 @@
 import os
 
 REVIEW = (
-    "Five stars for the sunsets, minus three because I have to sleep "
-    "through a third of the content I paid for. ★★☆☆☆"
+    "Five-star sunsets, one-star mornings, and the subscription "
+    "bills me in years. ★★★☆☆"
 )
 
 
